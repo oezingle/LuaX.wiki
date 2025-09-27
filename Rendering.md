@@ -1,7 +1,7 @@
 
 # Setting up your LuaX environment
 
-LuaX's library is agnostic in terms of what interface library or functionality is provided to it. This means that it can work effectively with nearly any UI library, provided a compatible NativeElement implementation. see [NativeElement](./NativeElement.md) for information on developing your own implementations.
+LuaX's library is agnostic in terms of what interface library or functionality is provided to it. This means that it can work effectively with nearly any UI library, provided a compatible NativeElement implementation. see [NativeElement](NativeElement) for information on developing your own implementations.
 
 ```lua
 local SomeElement = require("LuaX.util.NativeElement.SomeElement")
@@ -9,7 +9,7 @@ local LuaX = require("LuaX")
 local Renderer = LuaX.Renderer
 local create_element = LuaX.create_element
 
--- App is a function component
+-- App is a component
 local App = require("App")
 
 local function main ()
@@ -31,15 +31,15 @@ main()
 
 LuaX will now render components using that library! You can use elements from
 the UI library, but you can also write reusable functions that implement logic
-tied to these elements. See [Components](./components.md)
+tied to these elements. See [Components](Components)
 
 ## WorkLoops
 
 LuaX uses a lightweight WorkLoop class to store rendering tasks. Because Lua
 doesn't feature an event loop, the default WorkLoop is blocking. The WorkLoop
-base class ([src/util/WorkLoop/WorkLoop.lua](../src/util/WorkLoop/WorkLoop.lua))
+base class ([src/util/WorkLoop/WorkLoop.lua](../tree/master/src/util/WorkLoop/WorkLoop.lua))
 is easily extensible for non-blocking event loops.
-[GLibIdleWorkLoop](../src/util/WorkLoop/GLibIdle.lua) is a good example,
+[GLibIdleWorkLoop](../tree/master/src/util/WorkLoop/GLibIdle.lua) is a good example,
 providing support for Gtk/GLib's `GLib.MainLoop`. 
 
 In order to render content in the proper hierarchical manner, WorkLoops
