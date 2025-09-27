@@ -1,5 +1,7 @@
 Welcome to the LuaX wiki!
 
+Developers familiar with React will find LuaX very familiar
+
 ### Pages
 
 Quick start:
