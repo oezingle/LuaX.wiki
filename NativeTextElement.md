@@ -1,7 +1,7 @@
 
 # NativeTextElement
 
-`NativeTextElement` is a dumbed-down version of [NativeElement](NativeElement.md), designed to handle exclusively text literals. Most UI frameworks view text literals differently than other elements, so text-specific custom logic can be encapsulated within a class that extends `NativeTextElement`.
+`NativeTextElement` is a dumbed-down version of [NativeElement](NativeElement), designed to handle exclusively text literals. Most UI frameworks view text literals differently than other elements, so text-specific custom logic can be encapsulated within a class that extends `NativeTextElement`.
 
 `(Pseudocode)`
 ```lua
